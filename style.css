@@ -1,0 +1,8 @@
+.stApp {font-family: 'Pretendard','Noto Sans KR',system-ui,sans-serif; line-height:1.7;}
+[data-testid="stMainBlockContainer"] {max-width: 1440px; padding-top: 2rem;}
+[data-testid="stMarkdownContainer"] p {line-height:1.7; overflow-wrap:anywhere;}
+[data-testid="stText"] {white-space:pre-wrap; overflow-wrap:anywhere;}
+.stTextArea textarea {font-size:16px; line-height:1.65;}
+.stButton button, .stDownloadButton button {min-height:44px; border-radius:9px;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius:12px;}
+@media (max-width: 850px) { [data-testid="stHorizontalBlock"] {flex-wrap:wrap;} [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {flex: 1 1 100% !important; width:100% !important; min-width:0 !important;} [data-testid="stMainBlockContainer"] {padding-left:1rem; padding-right:1rem;} }
